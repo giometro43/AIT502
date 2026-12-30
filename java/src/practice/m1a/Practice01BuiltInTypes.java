@@ -43,16 +43,26 @@ public class Practice01BuiltInTypes {
 	//		 * - City department: Information Technology
 	String cityDepartment = "Information Technology";
 	//		 * - License classification: G (one character)
-	 	
+	char licenseClass = 'G';
 	//		 * - Auto-renewal enabled: true
+	boolean licenseAutoRenewal = true;
 	//		 * - Purchased (paid) seats: 212
+	int paidSeats = 212;
 	//		 * - Assigned (in use) seats: 187
+	int assignedSeats = 187;
 	//		 * - Price per purchased seat per month: $18.75
+	double seatPriceMonthly = 18.75;
 	//		 * - Proposed additional purchased seats: 15
+	int proposedNewSeats = 15;
 	//		 * - Months per year: 12
+	int monthsPerYear = 12;
 //	 * 2. Calculate current unused seats and current utilization (assigned seats as a percentage of purchased seats).
-//	 * 3. Calculate the current annual cost of all purchased seats.
-//	 * 4. Calculate the proposed purchased-seat total, unused-seat total, and proposed annual cost.
+	int unusedSeats = paidSeats - assignedSeats;
+	double seatUtilizationPercentage = (assignedSeats / paidSeats) * 100;
+	//	 * 3. Calculate the current annual cost of all purchased seats.
+	double annualSeatCost = (paidSeats * seatPriceMonthly) * monthsPerYear;
+	//	 * 4. Calculate the proposed purchased-seat total, unused-seat total, and proposed annual cost.
+	
 //	 * 5. Calculate the additional annual cost caused by the proposal.
 //	 * 6. Display the original attributes and all calculated results using descriptive labels; show currency and percentages to two decimal places.
 	
