@@ -37,6 +37,7 @@ package practice.m1a;
  * Complete independently. No starter implementation or expected answers.
  */
 public class Practice01BuiltInTypes {
+	 public static void main(String[] args) {
     // Write your independent implementation here.
 //	1. Declare a variable for each supplied attribute using an appropriate data type.
 
@@ -59,11 +60,35 @@ public class Practice01BuiltInTypes {
 //	 * 2. Calculate current unused seats and current utilization (assigned seats as a percentage of purchased seats).
 	int unusedSeats = paidSeats - assignedSeats;
 	double seatUtilizationPercentage = (assignedSeats / paidSeats) * 100;
-	//	 * 3. Calculate the current annual cost of all purchased seats.
+//	 * 3. Calculate the current annual cost of all purchased seats.
 	double annualSeatCost = (paidSeats * seatPriceMonthly) * monthsPerYear;
-	//	 * 4. Calculate the proposed purchased-seat total, unused-seat total, and proposed annual cost.
+//	 * 4. Calculate the proposed purchased-seat total, unused-seat total, and proposed annual cost.
+	int proposedSeatTotal = paidSeats + proposedNewSeats;
+	//redundant already defined right? unless the proposed seat total unused was the desired calc
+	int proposedUnusedSeatTotal = proposedSeatTotal - assignedSeats;
+	double proposedAnnualCost = (proposedSeatTotal * seatPriceMonthly) * monthsPerYear;
 	
 //	 * 5. Calculate the additional annual cost caused by the proposal.
+	double additionalSeatAnnualCost = proposedAnnualCost - annualSeatCost;
 //	 * 6. Display the original attributes and all calculated results using descriptive labels; show currency and percentages to two decimal places.
-	
+	System.out.print("cityDepartment = " + cityDepartment);
+	System.out.print("\nlicenseClass = " + licenseClass);
+	System.out.print("\nlicenseAutoRenewal = " + licenseAutoRenewal);
+	System.out.print("\npaidSeats = " + paidSeats);
+	System.out.print("\nassignedSeats = " + assignedSeats);
+	System.out.print("\nseatPriceMonthly = " + seatPriceMonthly);
+	System.out.print("\nproposedNewSeats = " + proposedNewSeats);
+	System.out.print("\nmonthsPerYear = " + monthsPerYear);
+	System.out.print("\nunusedSeats = " + unusedSeats);
+	System.out.print("\nseatUtilizationPercentage = " + seatUtilizationPercentage);
+	System.out.print("\nannualSeatCost = " + annualSeatCost);
+	System.out.print("\nproposedSeatTotal = " + proposedSeatTotal);
+	System.out.print("\nproposedUnusedSeatTotal = " + proposedUnusedSeatTotal);
+	System.out.print("\nproposedAnnualCost = " + proposedAnnualCost);
+	System.out.print("\nadditionalSeatAnnualCost = " + additionalSeatAnnualCost);
+
+
+
+
+	}
 }
