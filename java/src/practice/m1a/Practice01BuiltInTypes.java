@@ -4,15 +4,37 @@ package practice.m1a;
  * AIT 502 syllabus practice — Predefined data types
  * Chapter 1.2 — Built-in types
  *
- * A fictional City IT unit buys 187 licenses at $18.75 per month, has 212 purchased seats,
- * and is considering increasing purchases by 15. Declare a name, classification character,
- * true/false status, counts and prices with appropriate types. Report unused seats, current
- * utilization as a percentage, current annual cost for purchased seats and projected annual
- * cost after the increase. Use no loops, conditionals or arrays; preserve decimal precision
- * and do not hardcode calculated results. Test changing the purchase increase.
+ * Given information / input:
+ * - City department: Information Technology
+ * - License classification: G (one character)
+ * - Auto-renewal enabled: true
+ * - Purchased (paid) seats: 212
+ * - Assigned (in use) seats: 187
+ * - Price per purchased seat per month: $18.75
+ * - Proposed additional purchased seats: 15
+ * - Months per year: 12
  *
- * Complete independently. Explain the logic and verify your own test cases.
- * No starter implementation or expected answers are provided.
+ * Rules and assumptions:
+ * - All purchased seats are billed, whether assigned or unused.
+ * - The proposal increases purchased seats only; assigned seats remain 187.
+ * - The monthly price per seat remains unchanged.
+ *
+ * Requirements:
+ * 1. Declare a variable for each supplied attribute using an appropriate data type.
+ * 2. Calculate current unused seats and current utilization (assigned seats as a percentage of purchased seats).
+ * 3. Calculate the current annual cost of all purchased seats.
+ * 4. Calculate the proposed purchased-seat total, unused-seat total, and proposed annual cost.
+ * 5. Calculate the additional annual cost caused by the proposal.
+ * 6. Display the original attributes and all calculated results using descriptive labels; show currency and percentages to two decimal places.
+ *
+ * Test cases:
+ * - Run with the supplied values.
+ * - Change additional purchased seats from 15 to 0, then to 30; the calculations and labels must reflect the new value without editing the formulas.
+ *
+ * Restrictions:
+ * - No loops, conditional statements or arrays. Do not hardcode calculated results or repeat calculations unnecessarily.
+ *
+ * Complete independently. No starter implementation or expected answers.
  */
 public class Practice01BuiltInTypes {
     // Write your independent implementation here.

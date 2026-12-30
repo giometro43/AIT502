@@ -4,13 +4,33 @@ package practice.m1a;
  * AIT 502 syllabus practice — Predefined data types
  * Chapter 1 — Boolean expressions
  *
- * Given CPU utilization 74.5%, available disk space 18.2 GB, a failed-login count of 4 and
- * encryption enabled, report Boolean statements for CPU over 80%, disk below 20 GB, login
- * count at least 5, both resource thresholds exceeded, and whether any threshold was
- * exceeded. Repeat with values on each boundary. Do not use conditional statements.
+ * Given information / input:
+ * - CPU utilization: 74.5 percent
+ * - Available disk space: 18.2 GB
+ * - Failed-login count: 4
+ * - Encryption enabled: true
  *
- * Complete independently. Explain the logic and verify your own test cases.
- * No starter implementation or expected answers are provided.
+ * Rules and assumptions:
+ * - CPU alert: strictly greater than 80 percent.
+ * - Disk alert: strictly less than 20 GB.
+ * - Login alert: at least 5 failed logins.
+ * - Encryption alert: encryption is not enabled.
+ *
+ * Requirements:
+ * 1. Declare the four supplied inputs and calculate a Boolean value for each of the four alerts.
+ * 2. Calculate whether both the CPU and disk alerts are active.
+ * 3. Calculate whether at least one of the four alerts is active.
+ * 4. Display each original input and each Boolean result using descriptive labels.
+ *
+ * Test cases:
+ * - Run the supplied inputs.
+ * - Test CPU 80, disk 20, failed logins 5 and encryption enabled.
+ * - Test CPU 81, disk 19, failed logins 0 and encryption disabled.
+ *
+ * Restrictions:
+ * - No conditional statements, loops or arrays; use Boolean expressions and avoid hardcoded results.
+ *
+ * Complete independently. No starter implementation or expected answers.
  */
 public class Practice04BooleanExpressions {
     // Write your independent implementation here.

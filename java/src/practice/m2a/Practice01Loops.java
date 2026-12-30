@@ -4,13 +4,26 @@ package practice.m2a;
  * AIT 502 syllabus practice — Loops
  * Chapter 1 — Loops
  *
- * Read nonnegative daily incident counts until the user enters -1. Reject any other negative
- * values. Calculate number of days, total, minimum, maximum, mean, and how many days exceed
- * 10 incidents. Handle no observations gracefully. Use loops and conditionals, but no arrays.
- * Test a single day, invalid input and an empty dataset.
+ * Given information / input:
+ * - Read one whole-number daily incident count at a time until -1 is entered.
+ * - Example sequence: 4, 12, 0, 10, 15, -1.
  *
- * Complete independently. Explain the logic and verify your own test cases.
- * No starter implementation or expected answers are provided.
+ * Rules and assumptions:
+ * - Each nonnegative count is one valid day; zero is valid.
+ * - -1 ends input and is not counted. Any other negative value is rejected and ignored; continue reading.
+ * - A day exceeds the threshold only when its count is strictly greater than 10.
+ *
+ * Requirements:
+ * 1. Report the number of valid days, total incidents, minimum, maximum, mean (two decimal places) and number of days above 10.
+ * 2. If there are no valid days, report that there are no observations and do not calculate statistics that require at least one observation.
+ *
+ * Test cases:
+ * - Test the example sequence; test 7, -1; test -3, 5, -1; test -1 by itself.
+ *
+ * Restrictions:
+ * - Use loops and conditionals but no arrays. Assume inputs are whole numbers; do not hardcode the number of observations.
+ *
+ * Complete independently. No starter implementation or expected answers.
  */
 public class Practice01Loops {
     // Write your independent implementation here.

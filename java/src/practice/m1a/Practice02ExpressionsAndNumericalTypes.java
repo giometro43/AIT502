@@ -4,14 +4,30 @@ package practice.m1a;
  * AIT 502 syllabus practice — Predefined data types
  * Chapter 1 — Expressions and numerical types
  *
- * A lab receives two 16-bit readings of 32760 and 120, plus a fractional calibration
- * adjustment of 0.6. Compare calculations using appropriate integral and floating-point
- * types; report sum, difference, product, whole quotient, remainder and real quotient.
- * Explain which data type would safely hold the product of 100000 and 100000 and demonstrate
- * the calculation. Do not use loops or conditionals.
+ * Given information / input:
+ * - Signed 16-bit readings: 32760 and 120
+ * - Calibration adjustment: 0.6
+ * - Large integer operands: 100000 and 100000
  *
- * Complete independently. Explain the logic and verify your own test cases.
- * No starter implementation or expected answers are provided.
+ * Rules and assumptions:
+ * - Assume the two readings are integers and the second is nonzero.
+ * - The adjustment applies only to the first reading, not to the other calculations.
+ *
+ * Requirements:
+ * 1. Declare both readings, the fractional adjustment and the two large operands using appropriate types.
+ * 2. Display the sum, first minus second, product, whole-number quotient, remainder and real-valued quotient of the readings.
+ * 3. Display the first reading after applying the calibration adjustment.
+ * 4. Compute the product of the large operands without overflow; explain why the chosen numeric type and evaluation precision matter.
+ * 5. Display all inputs, named results and the adjusted reading.
+ *
+ * Test cases:
+ * - Run the supplied inputs; compare the whole-number and real-valued quotients.
+ * - Repeat with readings 15 and 4 and adjustment 0.25; do not change the formulas.
+ *
+ * Restrictions:
+ * - No loops or conditionals; do not hardcode results.
+ *
+ * Complete independently. No starter implementation or expected answers.
  */
 public class Practice02ExpressionsAndNumericalTypes {
     // Write your independent implementation here.
