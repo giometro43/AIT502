@@ -38,4 +38,22 @@ package practice.m1a;
  */
 public class Practice01BuiltInTypes {
     // Write your independent implementation here.
+//	1. Declare a variable for each supplied attribute using an appropriate data type.
+
+	//		 * - City department: Information Technology
+	String cityDepartment = "Information Technology";
+	//		 * - License classification: G (one character)
+	 	
+	//		 * - Auto-renewal enabled: true
+	//		 * - Purchased (paid) seats: 212
+	//		 * - Assigned (in use) seats: 187
+	//		 * - Price per purchased seat per month: $18.75
+	//		 * - Proposed additional purchased seats: 15
+	//		 * - Months per year: 12
+//	 * 2. Calculate current unused seats and current utilization (assigned seats as a percentage of purchased seats).
+//	 * 3. Calculate the current annual cost of all purchased seats.
+//	 * 4. Calculate the proposed purchased-seat total, unused-seat total, and proposed annual cost.
+//	 * 5. Calculate the additional annual cost caused by the proposal.
+//	 * 6. Display the original attributes and all calculated results using descriptive labels; show currency and percentages to two decimal places.
+	
 }
