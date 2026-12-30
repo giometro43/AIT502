@@ -110,5 +110,12 @@ public class Module_1A_Predefined_Data_Types {
         //6. Calculate the projected storage utilization percentage.
         System.out.printf("\nProjected Storage Utilization percentage after 30Days: %.2f", storageConsumed30Days / (totalStorage * 100));
         //7. Display all original attributes and calculated results in the console.
+        System.out.printf("\n serverName = " + availableStorage );
+        System.out.printf("\n totalStorage = " + availableStorage );
+        System.out.printf("\n usedStorage = " + usedStorage );
+        System.out.printf("\n dailyStorageGrowth = " + dailyStorageGrowth );
+        System.out.printf("\n daysToProject = " + daysToProject );
+        System.out.printf("\n encryptionEnabled = " + encryptionEnabled );
+        System.out.printf("\n serverClassification = " + serverClassification );
     }
 }

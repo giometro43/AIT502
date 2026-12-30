@@ -30,3 +30,20 @@ The Eclipse Java 21 project is in `java/`. All existing course packages and reso
 4. For future work, pull before editing and use **Team > Commit** then **Push** (or **Commit and Push** where available). The remote is `origin`, branch `master`. Authenticate using your own GitHub credentials or a supported credential manager; never commit tokens.
 
 The current practice class is `java/src/Module_1A_Predefined_Data_Types.java`.
+
+## AIT 502 retake study workspace
+
+The original course code and sample files remain in `java/src/m1a` through `java/src/m7b`. They are reference solutions, not the new practice workspace.
+
+- `java/src/Module_1A_Predefined_Data_Types.java` — your two existing knowledge checks, including your latest revision; its logic is intentionally unchanged.
+- `java/src/practice/` — 18 new practice classes based on the syllabus, including all modules 1A–6B, project design/implementation and final review.
+- `java/src/retake/` — 128 independent assignment retake shells, one for each older Java source file, organized under the original module or the cumulative review package. Each includes a rewritten practice prompt and a reference path; no implementation is included.
+
+### Study sequence
+
+1. Work through `practice.m1a` to `practice.m6b` in syllabus order, using the relevant `retake.m*` package for extra problems.
+2. Attempt each retake before opening its old source file. Complete all solutions yourself in the empty class shells; do not copy code from the originals.
+3. Use `practice.m7a`, `practice.m7b` and `practice.m8` for design, project implementation and cumulative review.
+4. Commit finished attempts regularly so they can be reviewed and graded without revealing solutions. The new exercises are original study prompts, not official graded assignments.
+
+The original repository lacks old Module 6A and 6B exercises; fresh practice classes cover both. Original text input files stay in their old paths; use project-relative paths when reading them. Existing source files may still contain historical machine-specific paths or pre-existing issues.
