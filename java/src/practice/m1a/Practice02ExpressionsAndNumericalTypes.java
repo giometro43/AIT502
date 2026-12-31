@@ -31,4 +31,27 @@ package practice.m1a;
  */
 public class Practice02ExpressionsAndNumericalTypes {
     // Write your independent implementation here.
+	
+//	 * - Signed 16-bit readings: 32760 and 120
+//	 * - Calibration adjustment: 0.6
+//	 * - Large integer operands: 100000 and 100000
+	
+//	 * 1. Declare both readings, the fractional adjustment and 
+//	 the two large operands using appropriate types.
+	int sixteenBitReading1 = 32760;
+	int sixteenBitReading2 = 120;
+	
+	double calibrationAdjustment = 0.6;
+	
+	int largeintOperand1 = 100000;
+	int largeintOperand2 = 100000;
+	
+//	 * 2. Display the sum, first minus second, product, 
+//	 whole-number quotient, remainder and real-valued quotient of the readings.
+	
+//	 * 3. Display the first reading after applying the calibration adjustment.
+//	 * 4. Compute the product of the large operands without overflow; 
+//	 explain why the chosen numeric type and evaluation precision matter.
+//	 * 5. Display all inputs, named results and the adjusted reading.
+	
 }
